@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "IconButton": {
+      "reviewVersion": 2,
+      "reviewer": "Sophia",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/oivjXlQ6M8atCUHL4VLWw7/testing-Airbnb-UI-Kit--Community---Copy-?node-id=393-9507&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "primary",
+            "size": "md",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "md",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "ghost",
+            "size": "md",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "danger",
+            "size": "md",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "sm",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "ghost",
+            "size": "sm",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "ghost",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "danger",
+            "size": "sm",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "danger",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Ghost, Danger, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-15T18:33:05.756Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "md",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Secondary",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "md",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Ghost",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "ghost",
+            "size": "md",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Danger",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "danger",
+            "size": "md",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "md",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "md",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "ghost",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "ghost",
+            "size": "md",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "ghost",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "danger",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "danger",
+            "size": "md",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "danger",
+            "size": "lg",
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "fb66190cfae04da48755dde83189fbfb7a2a24d8ff6ab7949d9491fdf886fd00",
+        "cssHash": "594438cfb67f794cd135cc15ae1edbe44bee95efc90133af756239acb9c0aa62",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "1d9d4ff917ea0fb37df346ced72bc55b9a0b806a8a09414a970476f2224d18a9"
+      }
+    },
+    "ListingCard": {
+      "reviewVersion": 2,
+      "reviewer": "Sophia",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/oivjXlQ6M8atCUHL4VLWw7/testing-Airbnb-UI-Kit--Community---Copy-?node-id=421-8479"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, OtherListing; appearance:true; ",
+      "reviewedAt": "2026-12-15T19:28:01.552Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src\\components\\ListingCard\\ListingCard.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "OtherListing",
+          "file": "src\\components\\ListingCard\\ListingCard.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "d543a5691c6cde6a8d7aceda2c11752cdb249b272ef3af37b79e03b6c6a7a18b",
+        "cssHash": "03a2704c1442b9600419b9aa6fcde7fe1b4933e46e032e64340e2fd9ef32d33b",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "1af05a598322ef6a4bd998e961d46664a9cb54c37a6c8399764c697d9c818214"
+      }
+    },
+    "Callout": {
+      "reviewVersion": 2,
+      "reviewer": "Sophia",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/oivjXlQ6M8atCUHL4VLWw7/testing-Airbnb-UI-Kit--Community---Copy-?node-id=424-10809"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, OtherReservation; appearance:true; ",
+      "reviewedAt": "2026-12-16T15:11:35.529Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src\\components\\Callout\\Callout.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "OtherReservation",
+          "file": "src\\components\\Callout\\Callout.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "d5c318d7edf55a07a8dd076b1bb0bc37fed9c2a49425e7368901adcac96244cb",
+        "cssHash": "45763f05bd57119eb09571ee7398ca7cb733221a6ae4d1536cf9dc3095f9c89f",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "13ff719b828573b872fe96aa864b417842e25346fd3c961abdca918ac206ad65"
+      }
+    },
+    "Chip": {
+      "reviewVersion": 2,
+      "reviewer": "Sophia",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/oivjXlQ6M8atCUHL4VLWw7/testing-Airbnb-UI-Kit--Community---Copy-?node-id=422-10540"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, OtherLabel; appearance:true; ",
+      "reviewedAt": "2026-12-16T15:35:54.322Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src\\components\\Chip\\Chip.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "OtherLabel",
+          "file": "src\\components\\Chip\\Chip.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "d87e8756e011697a267fbb50b7f16b4fe141d5408b61b098776f3e301441ab39",
+        "cssHash": "6d65fae872f071011506d90e9887c55cde61aa3f2a9775763b0b595e5eefc1c4",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "13ff719b828573b872fe96aa864b417842e25346fd3c961abdca918ac206ad65"
+      }
+    },
+    "SearchBar": {
+      "reviewVersion": 2,
+      "reviewer": "Sophia",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/oivjXlQ6M8atCUHL4VLWw7/testing-Airbnb-UI-Kit--Community---Copy-?node-id=418-8282"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "disabled": true
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Base, CustomValues, KeyboardFocus, DisabledBehavior; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+      "reviewedAt": "2026-12-16T15:36:52.922Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Base",
+          "file": "src\\components\\SearchBar\\SearchBar.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "CustomValues",
+          "file": "src\\components\\SearchBar\\SearchBar.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "KeyboardFocus",
+          "file": "src\\components\\SearchBar\\SearchBar.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "DisabledBehavior",
+          "file": "src\\components\\SearchBar\\SearchBar.stories.tsx",
+          "props": {
+            "disabled": true
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "79f39e2c76878b1a7e86d35f9c5d298b78820e407b5de3e0e5b1c4bd969d461a",
+        "cssHash": "0261d7bb387b6e1ca77c01617da46810f79d522d5887d9212fd928cd89230715",
+        "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "13ff719b828573b872fe96aa864b417842e25346fd3c961abdca918ac206ad65"
+      }
+    },
+    "Login": {
+      "reviewVersion": 2,
+      "reviewer": "Sophia",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/oivjXlQ6M8atCUHL4VLWw7/testing-Airbnb-UI-Kit--Community---Copy-?node-id=418-3086"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "disabled": true
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Base, CustomLabels, KeyboardFocus, DisabledBehavior; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+      "reviewedAt": "2026-12-16T16:23:32.262Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Base",
+          "file": "src\\components\\Login\\Login.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "CustomLabels",
+          "file": "src\\components\\Login\\Login.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "KeyboardFocus",
+          "file": "src\\components\\Login\\Login.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "DisabledBehavior",
+          "file": "src\\components\\Login\\Login.stories.tsx",
+          "props": {
+            "disabled": true
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "c0a526e2c7889aab4cd5bbaae2fa3f1333d2854e530b016c22fade15d1294f88",
+        "cssHash": "53a7e34be7fbe5ff3c7fbdccc2c9c68a8a464001bc0afcf9fe31ee486fbde364",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "13ff719b828573b872fe96aa864b417842e25346fd3c961abdca918ac206ad65"
+      }
+    }
+  },
+  "history": [
+    {
+      "component": "IconButton",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Sophia",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/oivjXlQ6M8atCUHL4VLWw7/testing-Airbnb-UI-Kit--Community---Copy-?node-id=393-9507&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Primary, Secondary, Ghost, Danger, Matrix; appearance:true, pointer:true, keyboard:true, api:false; no",
+        "reviewedAt": "2026-12-15T12:28:08.442Z",
+        "note": "no",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "api",
+            "passed": false
+          }
+        ],
+        "examples": [
+          {
+            "story": "Primary",
+            "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Secondary",
+            "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Ghost",
+            "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Danger",
+            "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "74a4638b24ae113ea5b8bf70d9b03c70e1dda3ebad5d38eb0453ee84f8469cde",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "8e491fccd90c960c81c4e79943f437b80b36c8a58dc4b0965e9e951758b2eecf"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+/* Callout — semantic/layout tokens only (G1, G10). Figma "Callouts" 424:10809, one look, display only. */
+/* The root width and the media block are the frame's own measured sizes; no layout token exists for
+   them, so both are written as exact multiples of the spacing token. */
+.ds-callout {
+  display: flex;
+  align-items: flex-start;
+  box-sizing: border-box;
+  width: calc(var(--spacing) * 90.25);
+  padding: var(--spacing-var-sds-size-space-600);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-corner-medium);
+  background: var(--color-surface-raised);
+}
+
+.ds-callout__content {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-var-sds-size-space-600);
+  min-width: 1px;
+}
+
+.ds-callout__title {
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-type-body-copy-18pt-semibold);
+  font-size: var(--text-type-body-copy-18pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  letter-spacing: var(--tracking-type-body-copy-18pt-semibold);
+  /* The text style reports lineHeight 100 while Figma's own code writes leading-normal on every text
+     layer; only normal fits the frame's measured height (plan section 5). */
+  line-height: normal;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.ds-callout__details {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-var-sds-size-space-400);
+  width: 100%;
+}
+
+.ds-callout__media {
+  flex: none;
+  width: calc(var(--spacing) * 27);
+  height: calc(var(--spacing) * 18);
+  border-radius: var(--radius-corner-medium);
+  background: var(--color-border);
+}
+
+.ds-callout__summary {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 0.5);
+  min-width: 1px;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.ds-callout__status {
+  margin: 0;
+  font-family: var(--font-type-body-copy-12pt-semibold);
+  font-size: var(--text-type-body-copy-12pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-12pt-semibold);
+  letter-spacing: var(--tracking-type-body-copy-12pt-semibold);
+  line-height: normal;
+  color: var(--color-danger);
+}
+
+.ds-callout__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-var-sds-size-space-200);
+  color: var(--color-text);
+}
+
+.ds-callout__listing {
+  margin: 0;
+  font-family: var(--font-type-body-copy-16pt-semibold);
+  font-size: var(--text-type-body-copy-16pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  letter-spacing: var(--tracking-type-body-copy-16pt-semibold);
+  line-height: normal;
+}
+
+.ds-callout__code {
+  margin: 0;
+  font-family: var(--font-type-body-copy-12pt-regular);
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-12pt-regular);
+  letter-spacing: var(--tracking-type-body-copy-12pt-regular);
+  line-height: normal;
+}
+
+/* Figma defines no hover, pressed, focus or disabled look for this frame: no such rules on purpose.
+   Nothing in the part is focusable, so there is no focus ring and no Tab stop (plan sections 2 and 5). */

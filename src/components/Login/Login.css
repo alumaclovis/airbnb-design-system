@@ -1,0 +1,127 @@
+/* Login — semantic/layout tokens only (G1). Figma node 418:3086 (instance "Login"), base state only.
+   Measured on the source's 249 x 38 box: label 0–104, globe 128–144, pill 168–249, both gaps 24. */
+.ds-login {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  /* The source leaves 24 between the three layout boxes. The globe's 1.5 stroke overhangs its own
+     box by 0.75 on each side, so this is 24 − 0.75 − 0.75 and the painted row still measures
+     104 + 23.25 + 17.5 + 23.25 + 81 = 249. */
+  gap: calc(var(--spacing) * 5.8125);
+  height: calc(var(--spacing) * 9.5);
+}
+
+.ds-login__host {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: none;
+  /* The source paints no background for the label; only the pill is filled. */
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Figma text style "Body Copy/14pt Semibold": size, weight 590, tracking 0 and lineHeight 100 all
+   come from the generated typography tokens for that style. */
+.ds-login__host-label {
+  font-family: var(--font-type-body-copy-14pt-semibold);
+  font-size: var(--text-type-body-copy-14pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  letter-spacing: var(--tracking-type-body-copy-14pt-semibold);
+  line-height: 1;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.ds-login__language {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  /* The globe's painted asset box (17.5), so no stroke has to overflow the button. */
+  width: calc(var(--spacing) * 4.375);
+  height: calc(var(--spacing) * 4.375);
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ds-login__globe-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ds-login__globe-icon circle,
+.ds-login__globe-icon ellipse,
+.ds-login__globe-icon line {
+  stroke: var(--color-text);
+}
+
+.ds-login__menu {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  box-sizing: border-box;
+  /* 81 = 1 border + 11 + hamburger 14 + 18 gap + avatar 30 + 6 + 1 border. */
+  gap: calc(var(--spacing) * 4.5);
+  width: calc(var(--spacing) * 20.25);
+  height: calc(var(--spacing) * 9.5);
+  padding: 0 calc(var(--spacing) * 1.5) 0 calc(var(--spacing) * 2.75);
+  border: var(--border-width-thin) solid var(--color-icon-button-bg);
+  border-radius: calc(var(--spacing) * 7.25);
+  background: var(--color-surface-raised);
+  cursor: pointer;
+}
+
+.ds-login__burger {
+  display: block;
+  flex: none;
+}
+
+.ds-login__burger line {
+  stroke: var(--color-text);
+}
+
+.ds-login__avatar {
+  position: relative;
+  display: block;
+  flex: none;
+  width: calc(var(--spacing) * 7.5);
+  height: calc(var(--spacing) * 7.5);
+}
+
+.ds-login__avatar-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ds-login__avatar-disc {
+  fill: var(--color-text-secondary);
+}
+
+.ds-login__avatar-figure circle {
+  fill: var(--color-bg);
+}
+
+.ds-login__badge {
+  position: absolute;
+  /* Source position: pill-local (64, 0) against the disc's own box at pill-local (44, 4). */
+  top: calc(var(--spacing) * -1);
+  left: calc(var(--spacing) * 5);
+  display: block;
+  width: calc(var(--spacing) * 3);
+  height: calc(var(--spacing) * 3);
+}
+
+.ds-login__badge-dot {
+  fill: var(--color-primary);
+  stroke: var(--color-on-primary);
+}
+
+/* Figma defines no hover, pressed, disabled or focus specimen for 418:3086, so there are no
+   :hover/:active rules, no disabled colors and no :focus-visible rule: keyboard focus keeps the
+   browser's own ring on the focused button's own box (plan revision 1, Q-04 and Q-12). */

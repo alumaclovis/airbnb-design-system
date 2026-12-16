@@ -1,0 +1,95 @@
+/* SearchBar — semantic/layout tokens only (G1). Figma node 418:8282, base state only. */
+.ds-searchbar {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  gap: var(--border-width-thin);
+  width: 100%;
+  /* The source node has a fixed height and centres its children instead of hugging them. */
+  height: calc(var(--spacing) * 15.5);
+  padding: 0 calc(var(--spacing) * 1.5);
+  border: var(--border-width-thin) solid var(--color-divider);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-raised);
+}
+
+.ds-searchbar__field {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-var-sds-size-space-100);
+  min-width: calc(var(--spacing) * 0.25);
+  padding: calc(var(--spacing) * 3.5) var(--spacing-var-sds-size-space-600);
+  border: none;
+  /* Figma paints each field white, the same value as the bar's own fill, so it stays transparent. */
+  background: transparent;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ds-searchbar__field:first-of-type {
+  border-radius: var(--radius-full) 0 0 var(--radius-full);
+}
+
+.ds-searchbar__label {
+  font-family: var(--font-type-body-copy-12pt-semibold);
+  font-size: var(--text-type-body-copy-12pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-12pt-semibold);
+  letter-spacing: var(--tracking-type-body-copy-12pt-semibold);
+  line-height: 1;
+  color: var(--color-text);
+}
+
+.ds-searchbar__value {
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  letter-spacing: var(--tracking-type-body-copy-14pt-regular);
+  line-height: 1;
+  color: var(--color-text-secondary);
+}
+
+.ds-searchbar__divider {
+  flex: none;
+  width: var(--border-width-thin);
+  height: calc(var(--spacing) * 6.25);
+}
+
+.ds-searchbar__divider line {
+  stroke: var(--color-divider);
+}
+
+.ds-searchbar__search {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--spacing-var-sds-size-space-1200);
+  height: var(--spacing-var-sds-size-space-1200);
+  padding: 0;
+  border: none;
+  /* Round so the browser's default focus ring follows the visible 48px disc. */
+  border-radius: var(--radius-full);
+  background: transparent;
+  cursor: pointer;
+}
+
+.ds-searchbar__search-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ds-searchbar__search-disc {
+  fill: var(--color-primary);
+}
+
+.ds-searchbar__search-glyph {
+  stroke: var(--color-on-primary);
+}
+
+/* Figma defines no hover, pressed or disabled look for this part, so there are no :hover/:active
+   rules and no disabled colors (plan revision 1, Q-08 and Q-10). Focus keeps the browser's own
+   ring, so there is no :focus-visible rule either. */

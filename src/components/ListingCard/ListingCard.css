@@ -1,0 +1,109 @@
+/* ListingCard — semantic/layout tokens only (G1, G10). Figma "Card" 421:8479, one state, display only. */
+/* The root width and the media height are the frame's own measured size; no layout token exists for
+   them, so both are written as exact multiples of the spacing token. */
+.ds-listingcard {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 4);
+  width: calc(var(--spacing) * 75.75);
+  background: transparent;
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  letter-spacing: var(--tracking-type-body-copy-14pt-regular);
+  /* The text style reports lineHeight 100 while Figma's own code writes leading-normal on every text
+     layer; only normal fits the measured height of the text block under the picture (plan section 5). */
+  line-height: normal;
+  color: var(--color-text);
+}
+
+.ds-listingcard__media {
+  position: relative;
+  height: calc(var(--spacing) * 71.75);
+  border-radius: var(--radius-corner-medium);
+  background: var(--color-surface-media);
+}
+
+.ds-listingcard__heart {
+  position: absolute;
+  top: calc(var(--spacing) * 4);
+  right: calc(var(--spacing) * 4);
+  display: block;
+}
+
+.ds-listingcard__dots {
+  position: absolute;
+  bottom: calc(var(--spacing) * 2);
+  left: 50%;
+  display: block;
+  transform: translateX(-50%);
+}
+
+.ds-listingcard__body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-listingcard__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 2);
+  min-width: 0;
+}
+
+.ds-listingcard__lines {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing);
+}
+
+.ds-listingcard__location,
+.ds-listingcard__subtitle,
+.ds-listingcard__dates,
+.ds-listingcard__price {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.ds-listingcard__location,
+.ds-listingcard__price-amount {
+  font-family: var(--font-type-body-copy-14pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  letter-spacing: var(--tracking-type-body-copy-14pt-semibold);
+}
+
+.ds-listingcard__subtitle,
+.ds-listingcard__dates {
+  color: var(--color-text-tertiary);
+}
+
+.ds-listingcard__rating {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--spacing);
+  color: var(--color-text);
+}
+
+/* A 4x4-spacing box; the star asset carries its own source size and sits at the source insets. */
+.ds-listingcard__star {
+  position: relative;
+  display: block;
+  flex: none;
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+}
+
+.ds-listingcard__star > svg {
+  position: absolute;
+  top: 4.19%;
+  left: 6.28%;
+  display: block;
+}
+
+/* Figma defines no hover, pressed, focus or disabled look for this frame: no such rules on purpose.
+   Nothing in the part is focusable, so there is no focus ring and no Tab stop (plan sections 2 and 5). */

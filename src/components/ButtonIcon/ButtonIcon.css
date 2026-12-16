@@ -1,0 +1,32 @@
+/* ButtonIcon — semantic/layout tokens only (G1). */
+.ds-buttonicon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.ds-buttonicon > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Figma defines no hover/pressed look for this set: no :hover/:active rules on purpose. */
+
+.ds-buttonicon:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-primary);
+  outline-offset: var(--border-width-thick);
+}
+
+.ds-buttonicon:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}

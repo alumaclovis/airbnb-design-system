@@ -1,0 +1,94 @@
+/* IconButton — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-iconbutton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  padding: 0;
+  border: var(--border-width-thin) solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard);
+}
+
+.ds-iconbutton__icon {
+  display: inline-flex;
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+}
+
+.ds-iconbutton__icon > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.ds-iconbutton--primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.ds-iconbutton--secondary {
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+  border-color: var(--color-border-strong);
+}
+
+.ds-iconbutton--ghost {
+  background: transparent;
+  color: var(--color-text);
+}
+
+.ds-iconbutton--danger {
+  background: var(--color-danger);
+  color: var(--color-on-primary);
+}
+
+.ds-iconbutton--primary:hover:not(:disabled) { background: var(--color-primary-hover); }
+.ds-iconbutton--primary:active:not(:disabled) { background: var(--color-primary-active); }
+.ds-iconbutton--secondary:hover:not(:disabled),
+.ds-iconbutton--ghost:hover:not(:disabled) { background: var(--color-surface); border-color: var(--color-border-strong); }
+.ds-iconbutton--danger:hover:not(:disabled) { filter: brightness(0.92); }
+
+.ds-iconbutton--sm { width: calc(var(--spacing) * 7); height: calc(var(--spacing) * 7); }
+.ds-iconbutton--lg { width: calc(var(--spacing) * 10); height: calc(var(--spacing) * 10); border-radius: var(--radius-full); }
+.ds-iconbutton--lg .ds-iconbutton__icon { width: calc(var(--spacing) * 5); height: calc(var(--spacing) * 5); }
+
+/* Figma "Icon button" 393:9507, Size L only. Size S and Disabled stay out of scope:
+   the two colors they need are not declared anywhere in the Figma file (plan revision 1). */
+.ds-iconbutton--secondary.ds-iconbutton--lg {
+  background: var(--color-icon-button-bg);
+  border-color: transparent;
+}
+
+.ds-iconbutton--primary.ds-iconbutton--lg {
+  background-image: var(--gradient-icon-button-1);
+  border-color: transparent;
+  color: var(--color-on-primary);
+}
+
+.ds-iconbutton--secondary.ds-iconbutton--lg:hover:not(:disabled) { background: var(--color-icon-button-bg-hover); }
+.ds-iconbutton--secondary.ds-iconbutton--lg:active:not(:disabled) { background: var(--color-icon-button-bg-pressed); }
+.ds-iconbutton--primary.ds-iconbutton--lg:hover:not(:disabled) { background-image: var(--gradient-icon-button-2); }
+.ds-iconbutton--primary.ds-iconbutton--lg:active:not(:disabled) { background-image: var(--gradient-icon-button-3); }
+
+.ds-iconbutton:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-primary);
+  outline-offset: var(--border-width-thick);
+}
+
+/* Figma draws the Size L focus ring in Shade 02, not in the brand color. */
+.ds-iconbutton--lg:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-border-strong);
+  outline-offset: var(--border-width-thick);
+}
+
+.ds-iconbutton:disabled {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}

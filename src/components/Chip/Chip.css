@@ -1,0 +1,26 @@
+/* Chip — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1).
+   Figma "Chips" 422:10540, base(유일) 상태 78×40, 정적 라벨. */
+.ds-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* 소스 20px/10px 패딩은 spacing 토큰(4px)의 정확한 배수다. */
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 5);
+  background: var(--color-surface-raised);
+  border: var(--border-width-thin) solid var(--color-border);
+  /* 소스 모서리 50px은 높이 40px에서 완전한 pill — radius-full이 동일하게 렌더한다. */
+  border-radius: var(--radius-full);
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  letter-spacing: var(--tracking-type-body-copy-14pt-regular);
+  /* 텍스트 스타일은 lineHeight 100을 보고하지만 Figma base 코드가 leading-normal을 쓴다.
+     소스 실측 높이는 위아래 패딩 + 텍스트 줄 상자의 합이고 normal일 때만 맞는다(계획 §6). */
+  line-height: normal;
+  white-space: nowrap;
+  color: var(--color-text);
+}
+
+/* Figma defines no hover, pressed, focus or disabled look for this frame (single variant read):
+   no such rules on purpose. Nothing in the part is focusable, so there is no focus ring
+   and no Tab stop (plan sections 2 and 5). */
